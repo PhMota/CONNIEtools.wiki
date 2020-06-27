@@ -17,7 +17,7 @@ The suboptions are
 * image
 * folder
 
-### Image suboptions
+### `image` suboption
 
 This command generates a simulated image with signature
 ```sh
@@ -26,10 +26,20 @@ $ ./simulation image
 
 Arguments:
 * **basename**
-this is an obligatory argument and it is used to generate output such as the `fits` image itself.
-* **-N, --number-of-events**
+obligatory argument which is used to generate output such as the `fits` image itself.
+* **-N, --number-of-charges** 
+number of point-like events generated (default: 0)
+* **--charge-range**
+range of the number of ionized electrons to be generated for at each point-like event (default: 5 200)
+* **--charge-gain**
+number of ADUs for each ionized electron (default: 7.25)
+* **--csv**
+generate a simulate report file with the information about the point-like events
+* **--pdf** and **--png**
+outputs an `pdf`or `png` file with the image itself
 
-### Folder suboptions
+
+### `folder` suboption
 
 ```sh
 $ ./simulation folder
@@ -43,8 +53,34 @@ This tool is called using
 $ ./image
 ```
 
+* header
+* analyse
+* simulate
+
 ## Catalog
 
 ```sh
 $ ./catalog
 ```
+
+* status
+* histogram
+* scatter
+* extract
+* match
+* simulate
+
+### `histogram` suboption
+
+Arguments:
+* **root_file**
+catalog input
+* **--branch-selections**
+pair of branch name and selection, e.g. E1 'n0 > 1'. The branch is used to generate a histogram constrained by the selection ─ which is shown in the histogram label. Can be used multiple times to generate multiple histograms in the same image
+* **--global-selections**
+* **--runID-range**
+* **--x-range**
+* **--binsize**
+* **--factor**
+* **-o, --output**
+* **--pdf** or **--png**

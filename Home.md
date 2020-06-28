@@ -157,4 +157,6 @@ list of energy values in ADUs for the extraction (default: 60 50 40 30)
 * **-b, --border**
 extra neighboring pixels to be included in the clusters
 * **--number-of-images**
-number of simulations to be generated and extracted for 
+number of simulations to be generated. The same simulations will be extracted for the different thresholds given
+
+the same options for the `simulation image` apply. 

@@ -70,6 +70,18 @@ $ ./catalog
 * match
 * simulate
 
+### `status` suboption
+
+Prints the names of the trees in the catalog and the names of the branches in each tree.
+
+Arguments:
+* **root_file**
+input catalog file
+* **-t, --tree**
+select tree to print
+* **--branches**
+print branch  values
+
 ### `histogram` suboption
 
 Arguments:
@@ -84,3 +96,29 @@ pair of branch name and selection, e.g. E1 'n0 > 1'. The branch is used to gener
 * **--factor**
 * **-o, --output**
 * **--pdf** or **--png**
+
+### `scatter` suboption
+
+* **root_file**
+input catalog, _e.g._, `/share/storage2/connie/DAna/Catalogs/hpixP_*_3165_*.root`. Wildcards are supported and only the first matched path will be used.
+* **--branch-selections**
+if three arguments are given, it sets the first to be the branch to be used as the 
+* **--global-selection**
+string of selection to be used for all branches
+* **--runID-range**
+runID range to speedup catalog access (default: `None`)
+* **--x-range**
+range of the x-axis associated with the first given branch, _e.g._ '-10./5' '10./5'
+* **--y-range**
+range of the y-axis associated with the second given branch
+* **--c-range
+range of the color-axis associated with the third given branch ─ if 4 argumentas are given for the **--branch-selections** option
+    p.add_argument('-o', '--output', type=str, default=argparse.SUPPRESS, help = 'output to file' )
+    p.add_argument('--pdf', action='store_true', default=argparse.SUPPRESS, help = 'output to pdf' )
+    p.add_argument('--png', action='store_true', default=argparse.SUPPRESS, help = 'output to png' )
+
+### `extract` suboption
+
+### `match` suboption
+
+### `simulation` suboption

@@ -14,8 +14,8 @@ $ ./simulation
 ```
 
 The suboptions are
-* image
-* folder
+* [image](#image-suboption)
+* [folder](#folder-suboption)
 
 ### `image` suboption
 
@@ -53,9 +53,9 @@ This tool is called using
 $ ./image
 ```
 
-* header
-* analyse
-* simulate
+* [header](#header-suboption)
+* [analyse](#analyse-suboption)
+* [simulate](#simulation-suboption)
 
 ## Catalog
 
@@ -63,12 +63,12 @@ $ ./image
 $ ./catalog
 ```
 
-* status
-* histogram
-* scatter
-* extract
-* match
-* simulate
+* [status](#status-suboption)
+* [histogram](#histogram-suboption)
+* [scatter](#scatter-suboption)
+* [extract](#extract-suboption)
+* [match](#match-suboption)
+* [simulate](#simulate-suboption)
 
 ### `status` suboption
 

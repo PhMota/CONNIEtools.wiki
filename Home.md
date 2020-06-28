@@ -1,9 +1,9 @@
 # Welcome to the CONNIE tools WIKI
 
 The tools are divided in three main functionalities
-* simulation
-* image
-* catalog
+* [simulation](#simulation)
+* [image](#image)
+* [catalog](#catalog)
 
 ## Simulation
 

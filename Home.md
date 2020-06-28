@@ -111,14 +111,50 @@ runID range to speedup catalog access (default: `None`)
 range of the x-axis associated with the first given branch, _e.g._ '-10./5' '10./5'
 * **--y-range**
 range of the y-axis associated with the second given branch
-* **--c-range
+* **--c-range**
 range of the color-axis associated with the third given branch ─ if 4 argumentas are given for the **--branch-selections** option
-    p.add_argument('-o', '--output', type=str, default=argparse.SUPPRESS, help = 'output to file' )
-    p.add_argument('--pdf', action='store_true', default=argparse.SUPPRESS, help = 'output to pdf' )
-    p.add_argument('--png', action='store_true', default=argparse.SUPPRESS, help = 'output to png' )
+* **-o, --output**
+basename for outputs
+* **--pdf** and **--png**
+saves a `pdf` or `png` output using the **--output** basename. If the basename is `''` uses the catalog name as basename.
+
 
 ### `extract` suboption
 
+* **basename**
+basename used for outputs
+* **fits_files**
+path to the fits file for extraction
+* **-t, --threshold**
+threshold energy in ADU to be used for extraction. Pixels with energy not under this value are clustered.
+* **-b, --border**
+integer that determines the number of neighboring pixels to be included in the clustering.
+* **--ohdu**
+list of HDUs to be extracted (default: range(2,16) )
+* **--exclude**
+list of HDUs _not_ to be extracted (default: 11 12 14)
+* **--verbose**
+prints extra information of the run
+
 ### `match` suboption
 
+* **basename**
+basename of the simulation `csv` file generated with the `simulation` code
+* **catalog**
+name of the catalog with the extracted hits where the matched information will be added
+* **-v', --verbose**
+prints extra information of the run
+
+
 ### `simulation` suboption
+
+* **basename**
+a folder will be generated with this name and the basename will be used for the outputs that will be placed inside this folder
+* **-v, --verbose**
+prints extra information of the run
+* **-t, --threshold**
+list of energy values in ADUs for the extraction (default: 60 50 40 30)
+* **-b, --border**
+extra neighboring pixels to be included in the clusters
+* **--number-of-images**
+number of simulations to be generated and extracted for 

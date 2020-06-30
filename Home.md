@@ -138,15 +138,21 @@ prints extra information of the run
 
 ### `match` suboption
 
+Matches the x and y positions from a simulation `csv` with the xPix and yPix up to level 1 in a `root` catalog.
+If a x and y positions matches an occupied xPix and yPix, it assigns the simulated depth, charge, energy, sigma (from the diffusion function in the `csv` file) and the id_code ('1' for the randomly generated, '2' for multiple matches for the same event, '10', '11' and '12' for simulated Si, Cu and second Cu fluorescences energy values). 
+
 * **basename**
 basename of the simulation `csv` file generated with the `simulation` code
 * **catalog**
 name of the catalog with the extracted hits where the matched information will be added
-* **-v', --verbose**
+* **-v, --verbose**
 prints extra information of the run
 
 
 ### `simulation` suboption
+
+Simulates multiple images with the previously mentioned simulation options, extracts and matches the simulated events with the extract hits.
+This is performed for differente extraction thresholds over the same simulated images.
 
 * **basename**
 a folder will be generated with this name and the basename will be used for the outputs that will be placed inside this folder

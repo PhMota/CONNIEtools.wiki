@@ -55,7 +55,28 @@ $ ./image
 
 * [header](#header-suboption)
 * [analyse](#analyse-suboption)
+* [display](#display-suboption)
 * [simulate](#simulation-suboption)
+
+### `header` suboption
+
+Arguments:
+* **input_file**
+`fits` file input
+* **--indices**
+HDU indices to be used
+* **--include**
+header fields to be shown
+* **--exclude**
+header fields not to be shown
+
+### `analyse` suboption
+
+### `display` suboption
+
+
+### `simulate` suboption
+
 
 ## Catalog
 

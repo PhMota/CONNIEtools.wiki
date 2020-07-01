@@ -60,6 +60,8 @@ $ ./image
 
 ### `header` suboption
 
+Prints the header fields and values of a `fits` file
+
 Arguments:
 * **input_file**
 `fits` file input
@@ -72,8 +74,62 @@ header fields not to be shown
 
 ### `analyse` suboption
 
+
 ### `display` suboption
 
+Arguments:
+* **input_file**
+`fits` file input
+* **--ohdu**
+OHDU to be displayed
+* **--E-span**
+energy range to be shown in the plot
+* **--plot**
+type of plot to be shown. Types are `image` (default) which shows x, y and E as color map; `proj` projects the image along the **--axis** axis, with E as the y-axis; `spectrum` projects in both x- and y-dimensions of the image and plots a histogram of E.
+    
+geometry options:
+* **--x-range**
+range in x
+* **--y-range**
+range in y
+* **--side**
+amplifier to be shown: '0' for the left (active) amplifier and '1' for the right (idle) amplifier. Default shows both amplifiers if present.
+* **--section**
+select section to be displayed. Sections are `data` (or `ac`) displays the physical active area; `bias` (or `os`) displays the overscan region. Defaults to show the whole image.
+* **--trim**
+trims the first 10 columns of the active image
+* **--half**
+displays the right half of the active image ─ to avoid the first columns that have a strong modulation
+
+correction options:
+* **--remove**
+set all energies above the given value in ADUs to NaN
+* **--global-bias**
+subtract the mean of the whole image ─ after side selection
+* **--correct-side**
+subtracts the left side from the right side ─ naive time-correlated noise subtraction
+        
+projection options:
+* **--axis**
+axis to project the image
+* **--dev**
+display deviations instead of the mean which is the default
+* **--no-max**
+suppress the max values
+* **--no-min**
+suppress the min values
+* **--no-mean**
+suppress the mean values
+* **--no-center**
+suppress the center values ─ from the full width at maximum height computation
+* **--no-median**
+suppress the median values
+* **--smooth**
+smoothen the median and mean lines
+    
+spectrum options
+* **--binsize**
+bin size for the histogram
 
 ### `simulate` suboption
 
